@@ -46,7 +46,8 @@ img2img with the base model is Forge's usual mechanism; the official code has no
 
 | File | Status |
 | :--- | :--- |
-| nynxz `iris-3b_bf16`, `iris-3b_int8_convrot`, `iris-3b.safetensors` (FP32), speridlabs `model.safetensors` | Tested (bf16 and INT8 on an RTX 2070) |
+| nynxz `iris-3b_bf16`, `iris-3b_int8_convrot` | Tested on an RTX 2070 |
+| nynxz `iris-3b.safetensors`, speridlabs `model.safetensors` (FP32) | Detected; the same weights at full precision, not tested on a GPU yet |
 | nynxz `iris-3b-depth_bf16`, `iris-3b-depth_int8_convrot` | Tested with **Depth**; refused in txt2img |
 | speridlabs `upscaler/model.safetensors` | Tested with **Restore x4**; it has the base layout and no tag, so it cannot be told apart from a base checkpoint |
 | realrebelai `Iris-3B-W4A8.safetensors` (`asym_w4a8_int8`) and GGUF | Detected and expected to load; not tested yet |
