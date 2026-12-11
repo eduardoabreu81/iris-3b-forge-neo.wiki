@@ -1,6 +1,6 @@
 # Text to Image
 
-The **iris** preset: Iris DPM++ 2M, schedule Iris, 50 steps, CFG 3, empty negative prompt, 1024×1024, seed 42. Text encoder `qwen3vl_4b_fp8_scaled`.
+The **Iris 3B** preset (**iris** on an older Forge Neo): Iris DPM++ 2M, schedule Iris, 50 steps, CFG 3, empty negative prompt, 1024×1024, seed 42. Text encoder `qwen3vl_4b_fp8_scaled`.
 
 ### Red fox
 
