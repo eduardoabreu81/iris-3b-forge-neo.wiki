@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/iris-3b-forge-neo/releases).
 
+## v0.4.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6): text to image, img2img, batches, the Turbo and upscaler LoRAs, **Restore x4** and **Depth**. No reForge file is changed
+- **Iris sampler and schedules on reForge** - **Iris DPM++ 2M**, **Iris** and **Iris Turbo** are added to its lists
+- **Forge Neo unchanged** - the same pictures as v0.3.0, pixel for pixel
+
 ## v0.3.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **Iris 3B** and shows in Forge's **Preset Editor**, where you can change it or save your own variants
