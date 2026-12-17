@@ -23,12 +23,26 @@ With **Text Encoder** on **Automatic**, reForge looks for `qwen3vl_4b_fp8_scaled
 
 ## Examples
 
-Both made on reForge with `iris-3b_int8_convrot`, 1344x768.
+Both made on reForge with `iris-3b_int8_convrot`. Times on an A40, once the model is loaded.
 
-<table><tr><td align="center" valign="top"><a href="images/reforge-promenade.jpg"><img src="images/reforge-promenade.jpg" alt="A woman on roller skates pulled by a dog along the Copacabana promenade, 50 steps" width="420"></a><br><sub>50 steps, seed 42, about 35 s on an A40 once loaded</sub></td><td align="center" valign="top"><a href="images/reforge-promenade-turbo.jpg"><img src="images/reforge-promenade-turbo.jpg" alt="The same scene with the Turbo LoRA in 4 steps" width="420"></a><br><sub>Turbo LoRA, 4 steps, seed 43, about 5 s</sub></td></tr></table>
+### 50 steps
+
+<a href="images/reforge-promenade.jpg"><img src="images/reforge-promenade.jpg" alt="A woman on roller skates with a dog on a leash on the Copacabana promenade" width="720"></a>
+
+1344x768, seed 53, about 35 s.
 
 ```text
-A young woman in her mid twenties on roller skates races along the wave-patterned black and white stone promenade of Copacabana beach in Rio de Janeiro, pulled by an excited caramel-colored mixed-breed dog on a taut red leash. She leans back laughing, curly dark hair flying, wearing a yellow T-shirt, denim shorts, knee pads and white roller skates. A green coconut with a straw has just slipped from her hand, and coconut water splashes through the air beside her. Behind them the turquoise sea, the beach with colorful umbrellas and the rounded green hills under a clear blue sky. Low camera angle, bright late afternoon sunlight, sharp action photograph, the dog's paws off the ground.
+A young woman in her mid twenties glides on white quad roller skates along the wave-patterned black and white stone promenade of Copacabana beach in Rio de Janeiro, beside a happy caramel-colored mixed-breed dog that trots ahead of her on a red leash. She holds the leash in one hand and laughs, curly dark hair in the wind, wearing a yellow T-shirt, denim shorts and black knee pads. Behind them the dry sand with colorful beach umbrellas, the calm turquoise sea and the rounded green hills under a clear blue sky. Full body view from the side, bright late afternoon sunlight, natural photograph.
+```
+
+### Turbo LoRA, 4 steps
+
+<a href="images/reforge-lisbon-turbo.jpg"><img src="images/reforge-lisbon-turbo.jpg" alt="A couple running down a street in Lisbon in the rain, with a yellow tram behind them" width="520"></a>
+
+1024x1024, seed 42, about 5 s.
+
+```text
+A candid 35mm photograph of a couple in their twenties running downhill and laughing in the rain on a steep cobblestone street in Lisbon. She wears a mustard raincoat and holds his hand, he wears a soaked denim jacket and shields his head with a folded newspaper. Behind them a yellow tram climbs the hill with its headlight on, tiled facades and wet laundry line the street, and the stones reflect the warm light of the shop windows. Motion in their hair and clothes, shallow depth of field <lora:iris-3b-turbo_r2-1000:1>
 ```
 
 ## Compared with Forge Neo
@@ -38,4 +52,4 @@ A young woman in her mid twenties on roller skates races along the wave-patterne
 - **Restore x4** and **Depth** - practically the same result
 - **Hires. fix** works on reForge; on Forge Neo it is not supported yet
 
-On both, the Turbo LoRA can draw an extra arm or leg in a busy action scene. Try another seed, or use the 50 steps.
+On both, the Turbo LoRA can draw an extra arm or leg, or a broken leash, in a busy scene. Try another seed, or use the 50 steps.
