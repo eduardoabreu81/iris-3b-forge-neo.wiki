@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/iris-3b-forge-neo/releases).
 
+## v0.4.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.4.0 - Runs On reForge
 
 - **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6): text to image, img2img, batches, the Turbo and upscaler LoRAs, **Restore x4** and **Depth**. No reForge file is changed
